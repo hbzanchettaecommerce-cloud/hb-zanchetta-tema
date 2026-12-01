@@ -1,3 +1,12 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
 {
   "sections": {
     "hero": {
@@ -6,6 +15,7 @@
         "slide1": {
           "type": "slide",
           "settings": {
+            "image": "shopify://shop_images/banner.png",
             "alt": "",
             "link": "",
             "eyebrow": "Direto da lavoura",
@@ -97,40 +107,40 @@
         "p1": {
           "type": "promo",
           "settings": {
+            "show_text": true,
             "link": "",
             "tag": "Mais pedido",
             "heading": "Amendoim <em>japonês</em>",
             "text": "Tradicional, pimenta ou cebola e salsa.",
             "button_label": "Comprar",
             "bg": "#223ca3",
-            "theme_image": "promo-japones.jpg",
-            "show_text": true
+            "theme_image": "promo-japones.jpg"
           }
         },
         "p2": {
           "type": "promo",
           "settings": {
+            "show_text": true,
             "link": "",
             "tag": "Clássico",
             "heading": "Amendoim <em>torrado</em>",
             "text": "Com sal ou sem sal, torrado no ponto certo.",
             "button_label": "Comprar",
             "bg": "#9a6526",
-            "theme_image": "promo-torrado.jpg",
-            "show_text": true
+            "theme_image": "promo-torrado.jpg"
           }
         },
         "p3": {
           "type": "promo",
           "settings": {
+            "show_text": true,
             "link": "",
             "tag": "Atacado",
             "heading": "Amendoim <em>cru</em>",
             "text": "Saca de 25 kg para indústria e revenda.",
             "button_label": "Comprar",
             "bg": "#131d52",
-            "theme_image": "promo-cru.jpg",
-            "show_text": true
+            "theme_image": "promo-cru.jpg"
           }
         }
       },
@@ -149,9 +159,9 @@
           "settings": {
             "label": "Japonês Tradicional",
             "sublabel": "1 kg · 2 kg · 5 kg",
-            "color": "#D9A441",
             "collection": "",
             "link": "",
+            "color": "#d9a441",
             "theme_image": "cat-japones-tradicional.jpg"
           }
         },
@@ -160,9 +170,9 @@
           "settings": {
             "label": "Japonês Pimenta",
             "sublabel": "1 kg · 2 kg · 5 kg",
-            "color": "#C8452C",
             "collection": "",
             "link": "",
+            "color": "#c8452c",
             "theme_image": "cat-japones-pimenta.jpg"
           }
         },
@@ -171,9 +181,9 @@
           "settings": {
             "label": "Japonês Cebola e Salsa",
             "sublabel": "1 kg · 2 kg · 5 kg",
-            "color": "#7DB54A",
             "collection": "",
             "link": "",
+            "color": "#7db54a",
             "theme_image": "cat-japones-cebola-salsa.jpg"
           }
         },
@@ -182,9 +192,9 @@
           "settings": {
             "label": "Torrado com Sal",
             "sublabel": "1 kg",
-            "color": "#C98A3E",
             "collection": "",
             "link": "",
+            "color": "#c98a3e",
             "theme_image": "cat-torrado-com-sal.jpg"
           }
         },
@@ -193,9 +203,9 @@
           "settings": {
             "label": "Torrado sem Sal",
             "sublabel": "1 kg",
-            "color": "#E3B57A",
             "collection": "",
             "link": "",
+            "color": "#e3b57a",
             "theme_image": "cat-torrado-sem-sal.jpg"
           }
         },
@@ -204,9 +214,9 @@
           "settings": {
             "label": "Amendoim Cru",
             "sublabel": "Saca 25 kg",
-            "color": "#9C4A3C",
             "collection": "",
             "link": "",
+            "color": "#9c4a3c",
             "theme_image": "cat-amendoim-cru.jpg"
           }
         }
@@ -246,8 +256,9 @@
         "heading": "Compre no <em>atacado</em> e revenda HB Zanchetta",
         "text": "Condições especiais para mercados, empórios e lojas de conveniência.",
         "button_label": "Quero ser revendedor",
-        "mascot": "prancheta",
-        "bg": "#f4ca00"
+        "use_theme_bg": true,
+        "bg": "#f4ca00",
+        "mascot": "prancheta"
       }
     },
     "offers": {
