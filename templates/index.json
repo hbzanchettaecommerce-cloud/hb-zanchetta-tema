@@ -1,12 +1,3 @@
-/*
- * ------------------------------------------------------------
- * IMPORTANT: The contents of this file are auto-generated.
- *
- * This file may be updated by the Shopify admin theme editor
- * or related systems. Please exercise caution as any changes
- * made to this file may be overwritten.
- * ------------------------------------------------------------
- */
 {
   "sections": {
     "hero": {
@@ -109,7 +100,7 @@
             "link": "",
             "tag": "Mais pedido",
             "heading": "Amendoim <em>japonês</em>",
-            "text": "Crocante, temperado e na medida.",
+            "text": "Tradicional, pimenta ou cebola e salsa.",
             "button_label": "Comprar",
             "bg": "#223ca3"
           }
@@ -118,9 +109,9 @@
           "type": "promo",
           "settings": {
             "link": "",
-            "tag": "Até 30% off",
-            "heading": "Pastas de <em>amendoim</em>",
-            "text": "Integral, cacau e mel.",
+            "tag": "Clássico",
+            "heading": "Amendoim <em>torrado</em>",
+            "text": "Com sal ou sem sal, torrado no ponto certo.",
             "button_label": "Comprar",
             "bg": "#9a6526"
           }
@@ -129,9 +120,9 @@
           "type": "promo",
           "settings": {
             "link": "",
-            "tag": "Para festas",
-            "heading": "Kits & <em>paçocas</em>",
-            "text": "Displays e kits para presentear.",
+            "tag": "Atacado",
+            "heading": "Amendoim <em>cru</em>",
+            "text": "Saca de 25 kg para indústria e revenda.",
             "button_label": "Comprar",
             "bg": "#131d52"
           }
@@ -150,43 +141,61 @@
         "c1": {
           "type": "category",
           "settings": {
+            "label": "Japonês Tradicional",
+            "sublabel": "1 kg · 2 kg · 5 kg",
+            "color": "#D9A441",
             "collection": "",
-            "label": "Torrado"
+            "link": ""
           }
         },
         "c2": {
           "type": "category",
           "settings": {
+            "label": "Japonês Pimenta",
+            "sublabel": "1 kg · 2 kg · 5 kg",
+            "color": "#C8452C",
             "collection": "",
-            "label": "Japonês"
+            "link": ""
           }
         },
         "c3": {
           "type": "category",
           "settings": {
+            "label": "Japonês Cebola e Salsa",
+            "sublabel": "1 kg · 2 kg · 5 kg",
+            "color": "#7DB54A",
             "collection": "",
-            "label": "Crocante"
+            "link": ""
           }
         },
         "c4": {
           "type": "category",
           "settings": {
+            "label": "Torrado com Sal",
+            "sublabel": "1 kg",
+            "color": "#C98A3E",
             "collection": "",
-            "label": "Pastas"
+            "link": ""
           }
         },
         "c5": {
           "type": "category",
           "settings": {
+            "label": "Torrado sem Sal",
+            "sublabel": "1 kg",
+            "color": "#E3B57A",
             "collection": "",
-            "label": "Doces & Paçoca"
+            "link": ""
           }
         },
         "c6": {
           "type": "category",
           "settings": {
+            "label": "Amendoim Cru",
+            "sublabel": "Saca 25 kg",
+            "color": "#9C4A3C",
             "collection": "",
-            "label": "Kits"
+            "link": ""
           }
         }
       },

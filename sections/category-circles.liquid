@@ -4,18 +4,28 @@
     {%- if section.settings.title != blank -%}<h2 class="disp">{{ section.settings.title }}</h2>{%- endif -%}
     <div class="cat-row" style="--cols: {{ section.blocks.size }};">
       {%- for block in section.blocks -%}
-        {%- assign c = block.settings.collection -%}
-        <a class="cat" href="{{ c.url | default: routes.collections_url }}" {{ block.shopify_attributes }}>
-          <span class="cat-disc">
+        {%- liquid
+          assign c = block.settings.collection
+          assign href = block.settings.link
+          if href == blank
+            assign href = c.url | default: routes.all_products_collection_url
+          endif
+        -%}
+        <a class="cat" href="{{ href }}" {{ block.shopify_attributes }}>
+          <span class="cat-disc" style="--cat-color: {{ block.settings.color }};">
             {%- if block.settings.image != blank -%}
               {{ block.settings.image | image_url: width: 300 | image_tag: loading: 'lazy', alt: '' }}
             {%- elsif c.featured_image -%}
               {{ c.featured_image | image_url: width: 300 | image_tag: loading: 'lazy', alt: '' }}
             {%- else -%}
-              {{ 'collection-' | append: forloop.index | placeholder_svg_tag: 'placeholder' }}
+              <svg class="cat-peanut" viewBox="0 0 64 64" aria-hidden="true">
+                <path d="M32 6c8.5 0 13 6.3 12.2 12.6-.6 4.7-4 7.1-4 11.1s4 6.4 4.8 11.8C46 48.6 39.9 58 32 58s-14-9.4-13-16.5c.8-5.4 4.8-7.8 4.8-11.8s-3.4-6.4-4-11.1C19 12.3 23.5 6 32 6z" fill="var(--cat-color)"/>
+                <path d="M25 17h14M24 24h16M24 40h16M25 47h14M29 9v46M35 9v46" stroke="#fff" stroke-opacity=".35" stroke-width="1.6" fill="none" stroke-linecap="round"/>
+              </svg>
             {%- endif -%}
           </span>
-          {{ block.settings.label | default: c.title | default: 'Categoria' }}
+          <span class="cat-label">{{ block.settings.label | default: c.title | default: 'Categoria' }}</span>
+          {%- if block.settings.sublabel != blank -%}<small class="cat-sub">{{ block.settings.sublabel }}</small>{%- endif -%}
         </a>
       {%- endfor -%}
     </div>
@@ -34,9 +44,12 @@
       "type": "category",
       "name": "Categoria",
       "settings": [
+        { "type": "text", "id": "label", "label": "Nome", "info": "Se vazio, usa o nome da coleção." },
+        { "type": "text", "id": "sublabel", "label": "Texto pequeno (opcional)", "info": "Ex.: 1 kg · 2 kg · 5 kg" },
+        { "type": "image_picker", "id": "image", "label": "Imagem", "info": "Quadrada, 300 x 300 px. Se vazio, usa a imagem da coleção ou o ícone de amendoim." },
         { "type": "collection", "id": "collection", "label": "Coleção" },
-        { "type": "image_picker", "id": "image", "label": "Imagem (opcional)", "info": "Quadrada. Se vazio, usa a imagem da coleção." },
-        { "type": "text", "id": "label", "label": "Nome (opcional)", "info": "Se vazio, usa o nome da coleção." }
+        { "type": "url", "id": "link", "label": "Ou um link específico", "info": "Ex.: a página de um produto. Tem prioridade sobre a coleção." },
+        { "type": "color", "id": "color", "label": "Cor do ícone (sem imagem)", "default": "#C98A3E" }
       ]
     }
   ],
@@ -45,12 +58,9 @@
     {
       "name": "Categorias em círculo",
       "blocks": [
-        { "type": "category", "settings": { "label": "Torrado" } },
-        { "type": "category", "settings": { "label": "Japonês" } },
-        { "type": "category", "settings": { "label": "Crocante" } },
-        { "type": "category", "settings": { "label": "Pastas" } },
-        { "type": "category", "settings": { "label": "Doces & Paçoca" } },
-        { "type": "category", "settings": { "label": "Kits" } }
+        { "type": "category", "settings": { "label": "Japonês Tradicional" } },
+        { "type": "category", "settings": { "label": "Japonês Pimenta" } },
+        { "type": "category", "settings": { "label": "Japonês Cebola e Salsa" } }
       ]
     }
   ]
