@@ -131,6 +131,13 @@ input, select, textarea { font: inherit; color: inherit; }
 .promo h3 { font-size: clamp(26px, 2.6vw, 36px); margin: 0 0 6px; }
 .promo p { margin: 0 0 14px; font-size: 13px; opacity: .9; }
 .promo .btn { align-self: flex-start; padding: 9px 18px; font-size: 12px; }
+.promo.has-photo { aspect-ratio: 1 / 1; }
+.promo.has-photo .promo-img { position: absolute; inset: 0; }
+.promo.has-photo .promo-img img { aspect-ratio: auto; height: 100%; transition: transform .5s ease; }
+.promo.has-photo:hover .promo-img img { transform: scale(1.04); }
+.promo.has-photo .promo-text { position: absolute; inset: 0; aspect-ratio: auto; z-index: 1; background: linear-gradient(180deg, rgba(10,16,48,0) 42%, rgba(10,16,48,.88) 100%); }
+.promo.has-photo .promo-text::before { display: none; }
+.promo.has-photo h3, .promo.has-photo p { text-shadow: 0 1px 8px rgba(0,0,0,.35); }
 
 /* Categorias */
 .cats { padding-block: 44px 0; }

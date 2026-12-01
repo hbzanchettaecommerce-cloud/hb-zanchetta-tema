@@ -15,6 +15,8 @@
           <span class="cat-disc" style="--cat-color: {{ block.settings.color }};">
             {%- if block.settings.image != blank -%}
               {{ block.settings.image | image_url: width: 300 | image_tag: loading: 'lazy', alt: '' }}
+            {%- elsif block.settings.theme_image != blank -%}
+              <img src="{{ block.settings.theme_image | asset_url }}" alt="" width="360" height="360" loading="lazy">
             {%- elsif c.featured_image -%}
               {{ c.featured_image | image_url: width: 300 | image_tag: loading: 'lazy', alt: '' }}
             {%- else -%}
@@ -49,7 +51,8 @@
         { "type": "image_picker", "id": "image", "label": "Imagem", "info": "Quadrada, 300 x 300 px. Se vazio, usa a imagem da coleção ou o ícone de amendoim." },
         { "type": "collection", "id": "collection", "label": "Coleção" },
         { "type": "url", "id": "link", "label": "Ou um link específico", "info": "Ex.: a página de um produto. Tem prioridade sobre a coleção." },
-        { "type": "color", "id": "color", "label": "Cor do ícone (sem imagem)", "default": "#C98A3E" }
+        { "type": "color", "id": "color", "label": "Cor do ícone (sem imagem)", "default": "#C98A3E" },
+        { "type": "text", "id": "theme_image", "label": "Imagem do tema (avançado)", "info": "Arquivo da pasta assets usado quando nenhuma imagem é escolhida acima." }
       ]
     }
   ],

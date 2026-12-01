@@ -102,7 +102,9 @@
             "heading": "Amendoim <em>japonês</em>",
             "text": "Tradicional, pimenta ou cebola e salsa.",
             "button_label": "Comprar",
-            "bg": "#223ca3"
+            "bg": "#223ca3",
+            "theme_image": "promo-japones.jpg",
+            "show_text": true
           }
         },
         "p2": {
@@ -113,7 +115,9 @@
             "heading": "Amendoim <em>torrado</em>",
             "text": "Com sal ou sem sal, torrado no ponto certo.",
             "button_label": "Comprar",
-            "bg": "#9a6526"
+            "bg": "#9a6526",
+            "theme_image": "promo-torrado.jpg",
+            "show_text": true
           }
         },
         "p3": {
@@ -124,7 +128,9 @@
             "heading": "Amendoim <em>cru</em>",
             "text": "Saca de 25 kg para indústria e revenda.",
             "button_label": "Comprar",
-            "bg": "#131d52"
+            "bg": "#131d52",
+            "theme_image": "promo-cru.jpg",
+            "show_text": true
           }
         }
       },
@@ -145,7 +151,8 @@
             "sublabel": "1 kg · 2 kg · 5 kg",
             "color": "#D9A441",
             "collection": "",
-            "link": ""
+            "link": "",
+            "theme_image": "cat-japones-tradicional.jpg"
           }
         },
         "c2": {
@@ -155,7 +162,8 @@
             "sublabel": "1 kg · 2 kg · 5 kg",
             "color": "#C8452C",
             "collection": "",
-            "link": ""
+            "link": "",
+            "theme_image": "cat-japones-pimenta.jpg"
           }
         },
         "c3": {
@@ -165,7 +173,8 @@
             "sublabel": "1 kg · 2 kg · 5 kg",
             "color": "#7DB54A",
             "collection": "",
-            "link": ""
+            "link": "",
+            "theme_image": "cat-japones-cebola-salsa.jpg"
           }
         },
         "c4": {
@@ -175,7 +184,8 @@
             "sublabel": "1 kg",
             "color": "#C98A3E",
             "collection": "",
-            "link": ""
+            "link": "",
+            "theme_image": "cat-torrado-com-sal.jpg"
           }
         },
         "c5": {
@@ -185,7 +195,8 @@
             "sublabel": "1 kg",
             "color": "#E3B57A",
             "collection": "",
-            "link": ""
+            "link": "",
+            "theme_image": "cat-torrado-sem-sal.jpg"
           }
         },
         "c6": {
@@ -195,7 +206,8 @@
             "sublabel": "Saca 25 kg",
             "color": "#9C4A3C",
             "collection": "",
-            "link": ""
+            "link": "",
+            "theme_image": "cat-amendoim-cru.jpg"
           }
         }
       },
