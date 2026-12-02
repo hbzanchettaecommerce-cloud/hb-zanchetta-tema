@@ -1,0 +1,45 @@
+{%- paginate collection.products by 24 -%}
+<div class="wrap" style="padding-bottom: 40px;">
+  <header class="coll-head" style="padding-top: 24px;">
+    <h1 class="disp">{{ collection.title | default: 'Produtos' }}</h1>
+    {%- if collection.description != blank -%}
+      <div class="rte">{{ collection.description }}</div>
+    {%- endif -%}
+  </header>
+
+  {%- if collection.products_count == 0 -%}
+    <div class="empty">
+      {% render 'mascot', name: 'duvida', class: 'mascot' %}
+      <h2>Nenhum produto por aqui ainda</h2>
+      <a class="btn btn-y" href="{{ routes.root_url }}">Voltar para a loja</a>
+    </div>
+  {%- else -%}
+    <p class="count" style="color: var(--muted);">{{ collection.products_count }} {% if collection.products_count == 1 %}produto{% else %}produtos{% endif %}</p>
+    <div class="grid" style="--cols: {{ section.settings.columns }};">
+      {%- for product in collection.products -%}
+        {% render 'product-card', product: product %}
+      {%- endfor -%}
+    </div>
+    {%- if paginate.pages > 1 -%}
+      <nav class="pagination" aria-label="Páginas">{{ paginate | default_pagination: next: '›', previous: '‹' }}</nav>
+    {%- endif -%}
+  {%- endif -%}
+</div>
+{%- endpaginate -%}
+
+{% schema %}
+{
+  "name": "Coleção",
+  "settings": [
+    {
+      "type": "range",
+      "id": "columns",
+      "label": "Colunas",
+      "min": 2,
+      "max": 5,
+      "step": 1,
+      "default": 4
+    }
+  ]
+}
+{% endschema %}
