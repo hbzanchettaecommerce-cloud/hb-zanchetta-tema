@@ -237,7 +237,7 @@
       "type": "featured-collection",
       "settings": {
         "title": "Mais vendidos",
-        "collection": "",
+        "collection": "frontpage",
         "limit": 10
       }
     },
@@ -245,7 +245,7 @@
       "type": "featured-collection",
       "settings": {
         "title": "Lançamentos",
-        "collection": "",
+        "collection": "frontpage",
         "limit": 10
       }
     },
@@ -265,7 +265,7 @@
       "type": "featured-collection",
       "settings": {
         "title": "Ofertas da semana",
-        "collection": "",
+        "collection": "frontpage",
         "limit": 10
       }
     },
