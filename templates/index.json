@@ -15,7 +15,8 @@
             "button_label": "Comprar agora",
             "mascot": "apontando",
             "bg": "#223ca3",
-            "text_style": "light"
+            "text_style": "light",
+            "theme_image_mobile": "banner-principal-mobile.jpg"
           }
         }
       },

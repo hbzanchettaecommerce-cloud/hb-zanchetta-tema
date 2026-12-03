@@ -17,6 +17,8 @@
               <picture>
                 {%- if block.settings.image_mobile != blank -%}
                   <source media="(max-width: 749px)" srcset="{{ block.settings.image_mobile | image_url: width: 900 }}">
+                {%- elsif block.settings.theme_image_mobile != blank -%}
+                  <source media="(max-width: 749px)" srcset="{{ block.settings.theme_image_mobile | asset_url }}">
                 {%- endif -%}
                 {{ block.settings.image | image_url: width: 2400 | image_tag: widths: '750,1100,1500,1920,2400', sizes: '(min-width: 1240px) 1240px, 100vw', alt: img_alt, loading: loading }}
               </picture>
@@ -65,6 +67,7 @@
         { "type": "paragraph", "content": "Com imagem: o banner mostra só a imagem (o texto já deve estar na arte). Sem imagem: mostra o texto abaixo sobre a cor de fundo." },
         { "type": "image_picker", "id": "image", "label": "Imagem desktop", "info": "1920 x 680 px" },
         { "type": "image_picker", "id": "image_mobile", "label": "Imagem celular", "info": "800 x 1000 px" },
+        { "type": "text", "id": "theme_image_mobile", "label": "Imagem celular do tema (avançado)", "info": "Arquivo da pasta assets usado quando nenhuma imagem celular é escolhida acima." },
         { "type": "text", "id": "alt", "label": "Descrição da imagem (acessibilidade)" },
         { "type": "url", "id": "link", "label": "Link" },
         { "type": "header", "content": "Banner de texto (sem imagem)" },
